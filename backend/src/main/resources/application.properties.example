@@ -1,0 +1,30 @@
+# ---------------------------------------------------------------------------
+# MWUS backend configuration (EXAMPLE).
+#
+# 1. Copy this file to "application.properties" in the same folder (it is git-ignored).
+# 2. Do NOT type real passwords into this file if you plan to publish the project.
+#    Instead set environment variables (see README). ${NAME:default} means
+#    "use environment variable NAME, otherwise the default after the colon".
+# ---------------------------------------------------------------------------
+server.port=8080
+
+# --- MySQL ---------------------------------------------------------------
+spring.datasource.url=jdbc:mysql://localhost:3306/mwus_db?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+spring.datasource.username=${MWUS_DB_USER:root}
+spring.datasource.password=${MWUS_DB_PASSWORD:}
+
+# "none"     = trust database/schema.sql (recommended; you create the tables yourself)
+# "update"   = let Hibernate add missing tables/columns (handy for quick experiments only)
+spring.jpa.hibernate.ddl-auto=${MWUS_DDL_AUTO:none}
+spring.jpa.open-in-view=false
+
+# --- App settings --------------------------------------------------------
+# How long a login stays valid.
+mwus.session.hours=12
+# First administrator, created at startup if both are set. Choose your own values.
+mwus.admin.email=${MWUS_ADMIN_EMAIL:}
+mwus.admin.password=${MWUS_ADMIN_PASSWORD:}
+
+# Hide internal error details from API responses.
+server.error.include-message=never
+server.error.include-stacktrace=never

@@ -1,0 +1,14 @@
+# Calm purple / cream theme. Streamlit reads this automatically when you run `streamlit run app.py`.
+[theme]
+primaryColor = "#6B5B95"
+backgroundColor = "#FBF7F0"
+secondaryBackgroundColor = "#EFE9F7"
+textColor = "#3E3A47"
+font = "sans serif"
+
+[server]
+headless = false
+maxUploadSize = 1
+
+[browser]
+gatherUsageStats = false

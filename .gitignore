@@ -1,0 +1,45 @@
+# --- secrets / local config (never commit) ---
+backend/src/main/resources/application.properties
+backend/src/main/resources/application-local.properties
+*.env
+.env
+frontend/.streamlit/secrets.toml
+
+# --- Java / Maven ---
+backend/target/
+*.class
+*.jar
+*.log
+
+# --- Python ---
+frontend/venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# --- IDEs / OS ---
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+# Additional generated files
+**/target/
+**/build/
+**/.venv/
+**/venv/
+**/__pycache__/
+*.py[cod]
+*.sqlite
+*.db
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+dist/
+node_modules/
+
+# Environment and secrets
+.env.*
+!.env.example

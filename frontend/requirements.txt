@@ -1,0 +1,4 @@
+# Versions below were tested with Python 3.12. Newer compatible versions should also work.
+streamlit>=1.40,<2
+requests>=2.31,<3
+pandas>=2.1
