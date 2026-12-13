@@ -1,4 +1,4 @@
-# MWUS: Mental Wellness Upkeep System (independent rebuild)
+# Mental Wellness Upkeep System
 
 A web-based **mental wellness support** platform for university students: mood tracking, private journaling, a
 gentle reflection assistant, anonymous peer support, wellness resources and an admin area.
